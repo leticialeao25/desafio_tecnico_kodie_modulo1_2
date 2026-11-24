@@ -1,0 +1,9 @@
+#fastapi: construção da API.
+#uvicorn: execução da API.
+#python-dotenv: leitura das configurações armazenadas no .env.
+# SDK oficial do Google para integração com Gemini
+
+fastapi
+uvicorn[standard]
+python-dotenv
+google-genai
