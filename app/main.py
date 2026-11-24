@@ -1,8 +1,10 @@
-from fastapi import FastAPI
-from pydantic import BaseModel 
-import os 
-from dotenv import load_dotenv 
-from google import genai 
+from fastapi import FastAPI, HTTPException
+from google.genai import errors
+from pydantic import BaseModel
+from dotenv import load_dotenv
+from google import genai
+import os
+
 
 load_dotenv() #Carrega as variáveis de ambiente do arquivo .env
 
@@ -44,13 +46,26 @@ def perguntar(dados: PerguntaEstudante):
     Não invente informações.
     """
 
-    response = client.models.generate_content(
-    model="gemini-3.8-flash",
-    contents=prompt
-)
+    try:
+        response = client.models.generate_content(
+            model="gemini-4-hydrogen",
+            contents=prompt
+        )
+    except errors.ServerError:
+        raise HTTPException(
+            status_code=503,
+            detail="Nosso assistente está temporariamente indisponível. Tente novamente em alguns instantes."
+        )
+
+    except errors.ClientError:
+        raise HTTPException(
+        status_code=502,
+        detail="Não foi possível processar sua solicitação junto ao serviço de inteligência artificial."
+    )
 
     return {
        "resposta": response.text,
        "nivel": dados.nivel
     }
+
 
