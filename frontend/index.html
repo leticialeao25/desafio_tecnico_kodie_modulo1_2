@@ -1,1 +1,83 @@
-!
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+AU+SA+Guides&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Bebas+Neue&display=swap" rel="stylesheet">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=BBH+Bogle&family=Tilt+Warp&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+   
+    <title>Português Inteligente</title>
+</head>
+
+<body>
+
+    <div class="header">
+      <h1>Português Inteligente <img src="./img/livro.svg" alt="Livro"></h1>
+    </div>
+
+<section class="guia">
+    <h2><img src="#" alt="">Bem-Vindo(a) ao seu guia de LÍngua Portuguesa </h2>  <!-- ideia de um livro flutuante -->
+
+    <p>Está com dificuldades para aprender Língua Portuguesa?</p>
+
+  <div class="card">
+    <p class="p-lista">Aqui está seu guia de estudos:</p>
+     <ul>
+      <li>Interação com IA</li>
+      <li>Aprender Conceitos</li>
+      <li>Realizar Questões</li>
+      <li>Testar Conhecimentos</li>
+      <li>Tirar Dúvidas</li>
+     </ul>
+</section>
+  </div>
+
+<section class="hero">
+  <h2 class="h2-hero">O que você gostaria de aprender hoje?</h2=c>  
+    <label for="nivel">Nível de conhecimento:</label>
+     <select id="nivel" name="nivel">
+         <option value="basico">Básico</option>
+         <option value="intermediario">Intermediário</option>
+         <option value="avancado">Avançado</option>
+ </select>
+
+
+        <form id="formPergunta" action="/perguntar" method="POST">
+            <label for="">Digite sua dúvida:</label>
+            <textarea name="perguntas" id="perguntas"  placeholder="Ex.: O que é um substantivo? Explique seus tipos e dê exemplos." required>
+            </textarea>
+
+                 <button type="submit" id="btnEnviar">
+                    <img src="./img/livro.svg" alt=""> Enviar pergunta
+                 </button>
+        </form>
+
+        <div id="resultado" class="resultado">
+                <h3>💡 Resposta</h3>
+
+                <p>
+                    A resposta da inteligência artificial aparecerá aqui.
+                </p>
+        </div>
+
+       </section>
+
+ <script src="script.js"></script>
+</body>
+</html>
