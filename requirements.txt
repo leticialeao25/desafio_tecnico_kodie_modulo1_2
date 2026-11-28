@@ -2,9 +2,11 @@
 #uvicorn: execução da API.
 #python-dotenv: leitura das configurações armazenadas no .env.
 # SDK oficial do Google para integração com Gemini
+#goroq: biblioteca para integração com Groq.
 
 fastapi
 uvicorn[standard]
 python-dotenv
 google-genai
+groq 
 requests

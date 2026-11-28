@@ -92,7 +92,7 @@ def perguntar(dados: PerguntaEstudante):
             "provedor": "Gemini"
         }
 
-    except errors.ServerError:
+    except errors.ApiError:
 
         print("Gemini indisponível. Tentando Groq...")
 
