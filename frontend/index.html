@@ -22,62 +22,80 @@
 
     <link rel="stylesheet" href="style.css">
    
-    <title>Português Inteligente</title>
+    <title>Guia Inteligente</title>
 </head>
 
 <body>
 
     <div class="header">
-      <h1>Português Inteligente <img src="./img/livro.svg" alt="Livro"></h1>
+      <h1>Português Inteligente </h1>
+      <img src="./img/livro.svg" alt="Livro">
     </div>
 
 <section class="guia">
-    <h2><img src="#" alt="">Bem-Vindo(a) ao seu guia de LÍngua Portuguesa </h2>  <!-- ideia de um livro flutuante -->
+    <h2><img src="#" alt="">Bem-Vindo(a) ao seu guia de Estudos </h2>  <!-- ideia de um livro flutuante -->
 
-    <p>Está com dificuldades para aprender Língua Portuguesa?</p>
+    <p class="p-guia"><strong>Está com dificuldades para aprender?</strong></p>
 
   <div class="card">
-    <p class="p-lista">Aqui está seu guia de estudos:</p>
-     <ul>
-      <li>Interação com IA</li>
-      <li>Aprender Conceitos</li>
-      <li>Realizar Questões</li>
-      <li>Testar Conhecimentos</li>
-      <li>Tirar Dúvidas</li>
+    <p class="p-lista"> <strong>Aqui está seu guia de estudos:</strong></p>
+     <ul class="card-ul">
+      <li class="card-li">Interação com IA</li>
+      <li class="card-li">Aprender Conceitos</li>
+      <li class="card-li">Realizar Questões</li>
+      <li class="card-li">Testar Conhecimentos</li>
+      <li class="card-li">Tirar Dúvidas</li>
      </ul>
 </section>
   </div>
 
 <section class="hero">
-  <h2 class="h2-hero">O que você gostaria de aprender hoje?</h2=c>  
-    <label for="nivel">Nível de conhecimento:</label>
-     <select id="nivel" name="nivel">
+
+  <p class="p-hero">Aqui você encontra respostas que precisa para aprender de forma inteligente!
+    <br> E ainda pode selecionar o seu nível de conhecimento.</p>
+
+
+  <div class="nivel-conhecimento">
+    <label for="nivel" class="form-label">   
+      <h3 class="h3-select-nivel">Clique aqui para selecionar seu nível:</h3>
+     <select id="nivel" name="nivel" class="form-select">
          <option value="basico">Básico</option>
          <option value="intermediario">Intermediário</option>
          <option value="avancado">Avançado</option>
- </select>
+     </select> 
+    </label>
+  </div>
+  
+     <form id="formPergunta">
+         <div class="perguntas">
+            <label for="perguntas">Faça uma pergunta:</label>
 
+            <textarea name="perguntas"
+             id="perguntas"
+             placeholder="Ex.: O que é um substantivo? Explique seus tipos e dê exemplos." 
+             required 
+             class="textarea"></textarea>
+        </div>
 
-        <form id="formPergunta" action="/perguntar" method="POST">
-            <label for="">Digite sua dúvida:</label>
-            <textarea name="perguntas" id="perguntas"  placeholder="Ex.: O que é um substantivo? Explique seus tipos e dê exemplos." required>
-            </textarea>
-
-                 <button type="submit" id="btnEnviar">
-                    <img src="./img/livro.svg" alt=""> Enviar pergunta
+                 <button type="submit" id="btnEnviar" class="button">
+                    <img src="./img/enviar.svg" alt="" class="img">
+                     Enviar pergunta
                  </button>
         </form>
 
-        <div id="resultado" class="resultado">
-                <h3>💡 Resposta</h3>
+     <div id="resultado" class="resultado">
 
-                <p>
-                    A resposta da inteligência artificial aparecerá aqui.
-                </p>
-        </div>
+      <div id="historico"></div>
+    </div>
+  
+     </div>
 
        </section>
 
- <script src="script.js"></script>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+<script src="script.js"></script>
+
 </body>
 </html>
