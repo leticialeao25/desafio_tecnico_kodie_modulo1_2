@@ -1,0 +1,11 @@
+HISTÓRICO DE MUDANÇA DE IDENTIDADE DO PROJETO
+
+O projeto foi inicialmente desenvolvido com o nome Português Inteligente e, durante sua evolução, passou a se chamar LêGuia.
+
+Por esse motivo, algumas capturas de tela, registros de testes e evidências ainda apresentam o nome anterior.
+
+Os dois nomes representam o mesmo projeto. A mudança ocorreu devido à ampliação da proposta inicial, que deixou de ser direcionada exclusivamente ao ensino da Língua Portuguesa e passou a abranger diferentes áreas do conhecimento.
+
+As identificações atuais foram atualizadas conforme a nova identidade do projeto.
+
+Português Inteligente = LêGuia.

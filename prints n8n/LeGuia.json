@@ -1,0 +1,156 @@
+{
+  "name": "LeGuia",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "portugues-inteligente",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        -32,
+        -384
+      ],
+      "id": "c8dbc83c-a317-40b8-97ca-6d84f8da0a7c",
+      "name": "Webhook",
+      "webhookId": "7bf4e451-f83d-4a76-b6bc-947fffbf12a8"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1264,
+        -304
+      ],
+      "typeVersion": 1,
+      "id": "886d9435-1c8b-4505-9822-8c05c2a349c1",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "1MpAKrTZBtGbBNbuM8MWg_EAv6wr-JTCXSO2TivUyXlQ",
+          "mode": "list",
+          "cachedResultName": "Portugues Inteligente - Dúvidas frequentes",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MpAKrTZBtGbBNbuM8MWg_EAv6wr-JTCXSO2TivUyXlQ/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Página1",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1MpAKrTZBtGbBNbuM8MWg_EAv6wr-JTCXSO2TivUyXlQ/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Pergunta ": "={{ $json.body.pergunta }}",
+            "Nível ": "={{ $json.body.nivel }}",
+            "Motivo ": "={{ $json.body.motivo }}",
+            "Data e Hora ": "={{ $now.toFormat('dd/MM/yyyy HH:mm:ss') }}",
+            "Status": "Pendente"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Pergunta ",
+              "displayName": "Pergunta ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Nível ",
+              "displayName": "Nível ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Motivo ",
+              "displayName": "Motivo ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Data e Hora ",
+              "displayName": "Data e Hora ",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        336,
+        -384
+      ],
+      "id": "90f7207c-f79e-4185-9dd6-c303cfe8bdf7",
+      "name": "Append row in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "tNRba3GcSLNOGtN0",
+          "name": "Google Sheets account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "Append row in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "timeSavedMode": "fixed",
+    "callerPolicy": "workflowsFromSameOwner",
+    "availableInMCP": false
+  },
+  "versionId": "7a6aac27-7ecf-4d7f-850d-18b8497a1687",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "abc3646068403bfee9d60c7eb61fc03fe1041b6dcb18fd34761fb72bc32b0cf7"
+  },
+  "nodeGroups": [],
+  "id": "5pAvipYn3zSb95vZ",
+  "tags": []
+}
